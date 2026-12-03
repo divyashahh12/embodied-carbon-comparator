@@ -1,0 +1,20 @@
+{
+  "name": "embodied-carbon-comparator",
+  "version": "1.0.0",
+  "description": "EcoStruct LCA — Embodied Carbon, Thermal U-Value & Green Building Material Comparator with Monte Carlo Uncertainty Analysis",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test tests/lca.test.js"
+  },
+  "keywords": [
+    "civil-engineering",
+    "sustainability",
+    "embodied-carbon",
+    "lca",
+    "green-building",
+    "monte-carlo"
+  ],
+  "license": "MIT"
+}

@@ -1,0 +1,81 @@
+project_id,typology,floor_area_m2,concrete_mix,masonry_system,steel_route,wall_u_value_w_m2k,carbon_intensity_kg_m2,cost_inr_m2,griha_band
+BLD-001,"Hostel Block",179,PPC 30% Fly Ash,Hollow Block,50% Recycled,1.87,260.2,5377,4-Star Green
+BLD-002,"Academic Building",63,Geopolymer,Clay Brick,50% Recycled,2.02,260.8,5176,4-Star Green
+BLD-003,"Commercial Office",417,Geopolymer,AAC Block,50% Recycled,0.68,180,5181,5-Star Eco
+BLD-004,"Residential G+1",322,30% RCA + PPC,AAC Block,EAF Recycled,0.68,174.4,5251,5-Star Eco
+BLD-005,"Hostel Block",312,GGBS 50%,CSEB,EAF Recycled,1.59,151.1,5319,4-Star Green
+BLD-006,"Academic Building",453,GGBS 50%,Hollow Block,50% Recycled,1.87,212,5466,4-Star Green
+BLD-007,"Commercial Office",151,GGBS 50%,CSEB,Primary BOF,1.59,212.3,5278,4-Star Green
+BLD-008,"Residential G+1",94,Geopolymer,CSEB,50% Recycled,1.59,180.5,5316,4-Star Green
+BLD-009,"Hostel Block",414,Geopolymer,Clay Brick,EAF Recycled,2.02,241.1,5388,4-Star Green
+BLD-010,"Academic Building",409,Geopolymer,CSEB,Primary BOF,1.59,209.2,5257,4-Star Green
+BLD-011,"Commercial Office",178,30% RCA + PPC,CSEB,50% Recycled,1.59,190.7,5265,4-Star Green
+BLD-012,"Residential G+1",349,PPC 30% Fly Ash,AAC Block,Primary BOF,0.68,230.9,5117,4-Star Green
+BLD-013,"Hostel Block",175,GGBS 50%,Hollow Block,EAF Recycled,1.87,183.7,4981,4-Star Green
+BLD-014,"Academic Building",203,GGBS 50%,AAC Block,Primary BOF,0.68,219.3,5357,4-Star Green
+BLD-015,"Commercial Office",404,30% RCA + PPC,Hollow Block,Primary BOF,1.87,283,5166,3-Star
+BLD-016,"Residential G+1",90,Geopolymer,CSEB,EAF Recycled,1.59,128.9,5644,4-Star Green
+BLD-017,"Hostel Block",264,PPC 30% Fly Ash,Fly-Ash Brick,Primary BOF,1.88,275.6,5181,3-Star
+BLD-018,"Academic Building",108,30% RCA + PPC,Clay Brick,Primary BOF,2.02,362.2,4984,Standard
+BLD-019,"Commercial Office",120,PPC 30% Fly Ash,Fly-Ash Brick,EAF Recycled,1.88,184.5,5138,4-Star Green
+BLD-020,"Residential G+1",356,Geopolymer,Fly-Ash Brick,EAF Recycled,1.88,152.1,5369,4-Star Green
+BLD-021,"Hostel Block",253,30% RCA + PPC,Fly-Ash Brick,EAF Recycled,1.88,203.5,5370,4-Star Green
+BLD-022,"Academic Building",445,OPC M25,Fly-Ash Brick,EAF Recycled,1.88,223.6,4952,4-Star Green
+BLD-023,"Commercial Office",260,30% RCA + PPC,Clay Brick,50% Recycled,2.02,295.6,5262,3-Star
+BLD-024,"Residential G+1",94,30% RCA + PPC,AAC Block,EAF Recycled,0.68,165.5,4607,5-Star Eco
+BLD-025,"Hostel Block",355,OPC M25,Clay Brick,EAF Recycled,2.02,286.2,5379,3-Star
+BLD-026,"Academic Building",63,Geopolymer,Fly-Ash Brick,Primary BOF,1.88,204.7,5776,4-Star Green
+BLD-027,"Commercial Office",453,Geopolymer,CSEB,Primary BOF,1.59,228.9,5386,4-Star Green
+BLD-028,"Residential G+1",158,PPC 30% Fly Ash,AAC Block,50% Recycled,0.68,219.1,5225,4-Star Green
+BLD-029,"Hostel Block",288,PPC 30% Fly Ash,Hollow Block,EAF Recycled,1.87,198,4771,4-Star Green
+BLD-030,"Academic Building",170,GGBS 50%,CSEB,Primary BOF,1.59,246.4,5455,4-Star Green
+BLD-031,"Commercial Office",382,PPC 30% Fly Ash,AAC Block,Primary BOF,0.68,259,5519,4-Star Green
+BLD-032,"Residential G+1",154,PPC 30% Fly Ash,Clay Brick,EAF Recycled,2.02,260.1,5145,4-Star Green
+BLD-033,"Hostel Block",413,PPC 30% Fly Ash,Clay Brick,Primary BOF,2.02,319.5,4748,3-Star
+BLD-034,"Academic Building",399,Geopolymer,CSEB,EAF Recycled,1.59,156.2,5092,4-Star Green
+BLD-035,"Commercial Office",375,Geopolymer,AAC Block,EAF Recycled,0.68,137.1,5698,5-Star Eco
+BLD-036,"Residential G+1",253,Geopolymer,AAC Block,50% Recycled,0.68,176.4,5149,5-Star Eco
+BLD-037,"Hostel Block",358,OPC M25,Hollow Block,Primary BOF,1.87,315.7,5245,3-Star
+BLD-038,"Academic Building",108,OPC M25,Fly-Ash Brick,50% Recycled,1.88,242,4773,4-Star Green
+BLD-039,"Commercial Office",50,GGBS 50%,Hollow Block,50% Recycled,1.87,235.8,4939,4-Star Green
+BLD-040,"Residential G+1",454,OPC M25,AAC Block,Primary BOF,0.68,249.6,5117,4-Star Green
+BLD-041,"Hostel Block",63,Geopolymer,Clay Brick,Primary BOF,2.02,307.7,5081,3-Star
+BLD-042,"Academic Building",396,PPC 30% Fly Ash,Fly-Ash Brick,EAF Recycled,1.88,173,5468,4-Star Green
+BLD-043,"Commercial Office",220,30% RCA + PPC,Fly-Ash Brick,50% Recycled,1.88,212.1,4893,4-Star Green
+BLD-044,"Residential G+1",394,30% RCA + PPC,AAC Block,EAF Recycled,0.68,178.5,5272,5-Star Eco
+BLD-045,"Hostel Block",332,OPC M25,Hollow Block,Primary BOF,1.87,321.6,5375,3-Star
+BLD-046,"Academic Building",322,GGBS 50%,Hollow Block,Primary BOF,1.87,228,4757,4-Star Green
+BLD-047,"Commercial Office",371,30% RCA + PPC,AAC Block,Primary BOF,0.68,264.2,4845,4-Star Green
+BLD-048,"Residential G+1",375,Geopolymer,Fly-Ash Brick,Primary BOF,1.88,214.7,5097,4-Star Green
+BLD-049,"Hostel Block",85,PPC 30% Fly Ash,Clay Brick,Primary BOF,2.02,332.5,5101,Standard
+BLD-050,"Academic Building",232,Geopolymer,AAC Block,Primary BOF,0.68,218.7,5861,4-Star Green
+BLD-051,"Commercial Office",68,Geopolymer,Hollow Block,50% Recycled,1.87,201.7,5860,4-Star Green
+BLD-052,"Residential G+1",189,30% RCA + PPC,AAC Block,50% Recycled,0.68,231.2,4846,4-Star Green
+BLD-053,"Hostel Block",185,PPC 30% Fly Ash,CSEB,Primary BOF,1.59,217,5190,4-Star Green
+BLD-054,"Academic Building",434,PPC 30% Fly Ash,AAC Block,50% Recycled,0.68,216,5059,4-Star Green
+BLD-055,"Commercial Office",170,OPC M25,AAC Block,Primary BOF,0.68,271,5557,3-Star
+BLD-056,"Residential G+1",418,OPC M25,Fly-Ash Brick,EAF Recycled,1.88,229.3,5273,4-Star Green
+BLD-057,"Hostel Block",325,PPC 30% Fly Ash,Fly-Ash Brick,50% Recycled,1.88,223,5219,4-Star Green
+BLD-058,"Academic Building",342,PPC 30% Fly Ash,Clay Brick,Primary BOF,2.02,341.6,5108,Standard
+BLD-059,"Commercial Office",257,GGBS 50%,Hollow Block,50% Recycled,1.87,246.9,5573,4-Star Green
+BLD-060,"Residential G+1",457,GGBS 50%,Fly-Ash Brick,EAF Recycled,1.88,169.8,4999,4-Star Green
+BLD-061,"Hostel Block",339,Geopolymer,AAC Block,50% Recycled,0.68,194.4,5076,5-Star Eco
+BLD-062,"Academic Building",419,Geopolymer,Hollow Block,EAF Recycled,1.87,177.8,5373,4-Star Green
+BLD-063,"Commercial Office",89,30% RCA + PPC,Fly-Ash Brick,EAF Recycled,1.88,191.1,4920,4-Star Green
+BLD-064,"Residential G+1",267,OPC M25,CSEB,50% Recycled,1.59,223.3,4904,4-Star Green
+BLD-065,"Hostel Block",158,Geopolymer,AAC Block,EAF Recycled,0.68,148.2,4882,5-Star Eco
+BLD-066,"Academic Building",62,GGBS 50%,Fly-Ash Brick,EAF Recycled,1.88,179.5,4586,4-Star Green
+BLD-067,"Commercial Office",49,Geopolymer,Hollow Block,EAF Recycled,1.87,206.4,5181,4-Star Green
+BLD-068,"Residential G+1",306,OPC M25,Clay Brick,EAF Recycled,2.02,290.9,5073,3-Star
+BLD-069,"Hostel Block",358,PPC 30% Fly Ash,Clay Brick,50% Recycled,2.02,313.8,4672,3-Star
+BLD-070,"Academic Building",260,PPC 30% Fly Ash,AAC Block,EAF Recycled,0.68,188.4,4910,5-Star Eco
+BLD-071,"Commercial Office",210,OPC M25,Fly-Ash Brick,Primary BOF,1.88,285.2,5194,3-Star
+BLD-072,"Residential G+1",133,Geopolymer,Hollow Block,Primary BOF,1.87,258.7,5634,4-Star Green
+BLD-073,"Hostel Block",236,Geopolymer,CSEB,Primary BOF,1.59,202.4,5497,4-Star Green
+BLD-074,"Academic Building",191,PPC 30% Fly Ash,Clay Brick,EAF Recycled,2.02,274.4,5266,3-Star
+BLD-075,"Commercial Office",298,OPC M25,AAC Block,Primary BOF,0.68,282.1,5044,3-Star
+BLD-076,"Residential G+1",435,Geopolymer,CSEB,Primary BOF,1.59,212.6,5068,4-Star Green
+BLD-077,"Hostel Block",182,Geopolymer,Hollow Block,50% Recycled,1.87,193.9,5876,4-Star Green
+BLD-078,"Academic Building",155,PPC 30% Fly Ash,AAC Block,EAF Recycled,0.68,200.7,4814,5-Star Eco
+BLD-079,"Commercial Office",431,PPC 30% Fly Ash,Fly-Ash Brick,Primary BOF,1.88,271.9,4922,3-Star
+BLD-080,"Residential G+1",341,30% RCA + PPC,Clay Brick,Primary BOF,2.02,344.8,5323,Standard
